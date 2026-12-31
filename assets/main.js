@@ -2,7 +2,7 @@
 const $=id=>document.getElementById(id);
 const icon=name=>'<svg aria-hidden="true"><use href="#'+name+'"/></svg>';
 const catalog=[
- ['files/resume.docx','许家华 · 游戏数值策划简历','852 KB'],
+ ['files/resume.docx','许家华 · 游戏数值策划简历','849 KB'],
  ['game/Border_Protocol_v1.8.html','边境协议：深空行动 v1.8','1.34 MB'],
  ['files/delta-report.docx','三角洲行动 · 枪械数值拆解案','275 KB'],
  ['files/delta-model.xlsx','三角洲行动 · 枪械数值模型','83 KB'],
