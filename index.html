@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>许家华 · 游戏数值策划作品集</title>
+<meta name="description" content="许家华的游戏数值策划作品集。试玩原创射击游戏《边境协议》，对比《三角洲行动》五套枪械配置，探索《杀戮尖塔 2》的构筑概率与铁甲战士卡牌数据库。">
+<meta name="theme-color" content="#faf8f1">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="preload" href="assets/hero.webp" as="image"><link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/data.js"></script><script defer src="assets/main.js"></script>
+</head>
+<body id="home">
+<svg xmlns="http://www.w3.org/2000/svg" class="sprites" aria-hidden="true">
+ <symbol viewBox="0 0 24 24" id="download"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 1 1 1h14q1 0 1-1v-3"/></symbol>
+ <symbol viewBox="0 0 24 24" id="arrow"><path d="M4 12h16m-6-6 6 6-6 6"/></symbol>
+ <symbol viewBox="0 0 24 24" id="up"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol viewBox="0 0 24 24" id="play"><path d="M5 3v18l15-9z" fill="currentColor" stroke-width="1.2"/></symbol>
+ <symbol viewBox="0 0 24 24" id="folder"><path d="M2 7V5a1 1 0 0 1 1-1h6l3 3h9a1 1 0 0 1 1 1v10a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2zm0 3h20"/></symbol>
+ <symbol viewBox="0 0 24 24" id="mail"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+ <symbol viewBox="0 0 24 24" id="close"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+ <symbol viewBox="0 0 24 24" id="copy"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3v12h2"/></symbol>
+ <symbol viewBox="0 0 24 24" id="down"><path d="M12 3v18M5 14l7 7 7-7"/></symbol>
+ <symbol viewBox="0 0 22 16" id="chev"><path fill="currentColor" stroke="none" d="M0 0h5v3h3v3h3v4H8v3H5v3H0v-3h3v-3h3V6H3V3H0zM11 0h5v3h3v3h3v4h-3v3h-3v3h-5v-3h3v-3h3V6h-3V3h-3z"/></symbol>
+</svg>
+<header>
+ <div class="wrap bar">
+  <a class="brand" href="#home"><img src="assets/mark.svg" alt="" width="38" height="32">许家华</a>
+  <nav aria-label="主导航"><a href="#home" aria-current="page">首页</a><a href="#work">精选作品</a><a href="#about">关于我</a></nav>
+  <a class="btn small resume" href="files/resume.docx" download="许家华_游戏数值策划简历.docx"><svg><use href="#download"/></svg>下载简历</a>
+ </div>
+</header>
+<main>
+<section class="hero" aria-labelledby="main-title">
+ <img class="landscape" src="assets/hero.webp" alt="" fetchpriority="high" width="1983" height="793">
+ <div class="wrap">
+  <div class="intro">
+   <div class="eyebrow"><i></i>GAME DESIGN PORTFOLIO</div>
+   <h1 id="main-title">游戏数值策划<br><span>作品集</span><svg class="spark" viewBox="0 0 52 44" aria-hidden="true"><path fill="#ff952b" d="M15 6h5v10h5v5h10v5H25v5h-5v10h-5V31h-5v-5H0v-5h10v-5h5z"/><path fill="#ffb644" d="M40 0h4v6h6v4h-6v6h-4v-6h-6V6h6z"/></svg></h1>
+   <p>我是许家华，西北大学应用统计学专业本科生。<br>用数学模型拆解战斗机制，用可玩原型验证设计。</p>
+   <div class="actions">
+    <a class="btn primary" href="#work">浏览作品<svg><use href="#down"/></svg></a>
+    <a class="btn trial" href="game/Border_Protocol_v1.8.html" target="_blank" rel="noopener"><svg><use href="#play"/></svg>试玩《边境协议》</a>
+   </div>
+  </div>
+ </div>
+</section>
+<section id="work" class="wrap section">
+ <div class="sectionhead">
+  <h2><svg><use href="#chev"/></svg>精选作品</h2>
+  <button class="textlink" data-view="files"><svg><use href="#folder"/></svg>全部文件 <span>06</span></button>
+ </div>
+ <div class="projects">
+  <article>
+   <button class="cover" data-view="border" aria-label="查看边境协议设计说明"><img src="assets/border.webp" alt="极地太空前哨的远征队员"><span><b></b>可试玩</span></button>
+   <div class="desc">
+    <div class="category">原创游戏 <em>/</em> 射击生存</div>
+    <h3>边境协议<span>：深空行动</span></h3>
+    <p>在三张地图里守住军事设施。共享弹量、技能选择和怪物波次，如何改变玩家的防守策略？</p>
+    <div class="links"><a class="cta trial" href="game/Border_Protocol_v1.8.html" target="_blank" rel="noopener">立即试玩<svg><use href="#up"/></svg></a><button data-view="border">设计说明<svg><use href="#arrow"/></svg></button></div>
+   </div>
+  </article>
+  <article>
+   <button class="cover" data-view="delta" aria-label="打开三角洲行动交战距离对比"><img src="assets/delta.webp" alt="绿色网格上的枪械像素插画"></button>
+   <div class="desc">
+    <div class="category">数值拆解 <em>/</em> FPS</div>
+    <h3>三角洲行动<span> · 枪械数值</span></h3>
+    <p>同样命中胸部，为什么换一根枪管就能少打一发？对比五套配置，找出击倒时间的分界点。</p>
+    <div class="links"><button class="cta" data-view="delta">交互对比<svg><use href="#arrow"/></svg></button><a href="files/delta-report.docx" download="三角洲行动_枪械数值拆解案.docx">拆解报告<svg><use href="#download"/></svg></a></div>
+   </div>
+  </article>
+  <article>
+   <button class="cover" data-view="spire" aria-label="打开杀戮尖塔 2 构筑概率模型和卡牌库"><img src="assets/spire.webp" alt="暮色尖塔前的剑、盾与火焰卡牌"></button>
+   <div class="desc">
+    <div class="category">平衡性分析 <em>/</em> Roguelike</div>
+    <h3>杀戮尖塔 2<span> · 卡牌构筑</span></h3>
+    <p>删掉两张牌，起手抽到关键牌的概率能提高多少？结合 90 张铁甲战士卡牌，分析构筑稳定性。</p>
+    <div class="links"><button class="cta" data-view="spire">探索模型<svg><use href="#arrow"/></svg></button><a href="files/spire-report.docx" download="杀戮尖塔2数值拆解与平衡性分析.docx">分析报告<svg><use href="#download"/></svg></a></div>
+   </div>
+  </article>
+ </div>
+</section>
+<section id="about" class="wrap section">
+ <h2><svg><use href="#chev"/></svg>关于我</h2>
+ <div class="bio">
+  <div class="id-card"><img src="assets/player.png" alt="边境协议远征队员像素角色" width="82" height="82"><div><h3>许家华</h3><p>游戏数值策划实习生 · 求职中</p></div></div>
+  <div class="statement"><h3>西北大学 · 数学学院</h3><p>应用统计学本科　2023.09 — 2027.06</p>
+   <p>我喜欢从游玩中找问题。在 CS2 的 2,400 多小时和《三角洲行动》的 1,300 多小时里，我常常琢磨一发子弹的差距。在卡牌游戏里，我关心的是一次删牌会改变多少胜算。</p>
+   <p>我用 Excel 搭建数值模型，用 Python 和 MATLAB 分析数据，再把设计放进可以实际操作的原型中检验。</p>
+   <div class="contact"><a href="mailto:1192943973@qq.com"><svg><use href="#mail"/></svg>1192943973@qq.com</a><button class="icon" id="copy-email" aria-label="复制邮箱" title="复制邮箱"><svg><use href="#copy"/></svg></button><span role="status" id="copy-msg"></span></div>
+  </div>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 许家华</span><a href="#home">回到顶部<svg><use href="#down"/></svg></a></div></footer>
+<dialog id="modal" aria-labelledby="dialog-title"><div class="modal-head"><h2 id="dialog-title"></h2><button class="icon" id="dismiss" aria-label="关闭"><svg><use href="#close"/></svg></button></div><div id="detail"></div></dialog>
+</body></html>
